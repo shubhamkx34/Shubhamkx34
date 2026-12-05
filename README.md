@@ -519,10 +519,6 @@
       </a>
       <br/><br/>
      
-      <!-- FILL: remove comment markers to enable LinkedIn
-      <a href="https://linkedin.com/in/sk7697"><img src="https://img.shields.io/badge/LinkedIn-Connect-1D4ED8?style=for-the-badge&logo=linkedin&logoColor=F8FAFC&labelColor=0B192C" alt="LinkedIn" /></a>
-      -->
-    </td>
   </tr>
 </table>
 
