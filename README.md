@@ -518,8 +518,7 @@
         <img src="./assets/contact.svg" width="860" alt="Let's build something. Email shubhamkx34@gmail.com" />
       </a>
       <br/><br/>
-      <a href="mailto:shubhamkx34@gmail.com"><img src="https://img.shields.io/badge/Email-shubhamkx34%40gmail.com-DC2626?style=for-the-badge&logo=gmail&logoColor=F8FAFC&labelColor=0B192C" alt="Email" /></a>
-      <a href="https://github.com/shubhamkx34"><img src="https://img.shields.io/badge/GitHub-shubhamkx34-1D4ED8?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=0B192C" alt="GitHub" /></a>
+     
       <!-- FILL: remove comment markers to enable LinkedIn
       <a href="https://linkedin.com/in/sk7697"><img src="https://img.shields.io/badge/LinkedIn-Connect-1D4ED8?style=for-the-badge&logo=linkedin&logoColor=F8FAFC&labelColor=0B192C" alt="LinkedIn" /></a>
       -->
