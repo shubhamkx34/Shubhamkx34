@@ -244,71 +244,12 @@
 
 <br/>
 
-<!-- ───────────── 2. MULTI-AGENT RESEARCH ───────────── -->
-<table width="100%">
-  <thead>
-    <tr>
-      <th align="left" width="60%"><code>▸ 02 // Multi-Agent Research System | Autonomous Web Research & Report Generator</code></th>
-      <th align="right" width="40%">
-        <a href="https://github.com/shubhamkx34/Langchain-Multi-Agent-Research-System"><img src="https://img.shields.io/badge/GitHub-Repo-1D4ED8?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=0B192C" alt="Repo" /></a>
-        <a href="https://langchain-multi-agent-research-system-yfao.onrender.com/"><img src="https://img.shields.io/badge/Live-Demo-DC2626?style=for-the-badge&logo=googlechrome&logoColor=F8FAFC&labelColor=0B192C" alt="Live demo" /></a>
-      </th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td colspan="2" align="center">
-        <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B192C,35:B91C1C,65:1D4ED8,100:0B192C&height=2" alt="" />
-        <br/><br/>
-        <img src="./assets/pipeline.svg" width="900" alt="Pipeline: Topic to Search Agent to Reader Agent to Writer Chain to Critic Chain, with top-5 snippets feeding the Writer directly" />
-      </td>
-    </tr>
-    <tr>
-      <td colspan="2">
-        <p>An autonomous web research and report generator combining tool-calling agents (Search, Reader) with structured LangChain (LCEL) chains (Writer, Critic) to research topics, synthesize sourced Markdown reports, and generate standardized 1–10 quality assessments.</p>
-        <p><code>Python</code> <code>LangChain (LCEL)</code> <code>Groq</code> <code>Tavily</code> <code>Trafilatura</code> <code>Readability-lxml</code> <code>BeautifulSoup4</code> <code>Streamlit</code></p>
-        <details>
-          <summary><b>🛡️ How it is built</b> (click to expand)</summary>
-          <br/>
-          <table width="100%">
-            <thead>
-              <tr>
-                <th align="left" width="24%">Decision</th>
-                <th align="left">What it does</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><b>Modular multi-agent workflow</b></td>
-                <td>Combines autonomous tool-calling agents (Search, Reader) with structured LCEL chains to automate end-to-end report generation and standardized 1–10 quality assessments (strengths, gaps, verdict).</td>
-              </tr>
-              <tr>
-                <td><b>Relevance-ranked ingestion</b></td>
-                <td>Filters direct <code>.pdf</code> links, retains 300-character broad snippets from the top 5 Tavily results, and deep-scrapes only the top 2 scored URLs with 5,000-character context caps to prevent token overflow.</td>
-              </tr>
-              <tr>
-                <td><b>3-tier HTML extractor</b></td>
-                <td>Fault-tolerant fallback pipeline (<code>Trafilatura</code> → <code>Readability-lxml</code> → <code>BeautifulSoup4</code>) with 200-character validity gates, boilerplate DOM stripping (<code>nav</code>, <code>footer</code>, <code>script</code>, <code>aside</code>), and timeout/empty-response fallbacks.</td>
-              </tr>
-              <tr>
-                <td><b>Live telemetry UI</b></td>
-                <td>Streamlit interface with live 4-stage progress tracking, raw scraper telemetry logs, and downloadable <code>.md</code> report export.</td>
-              </tr>
-            </tbody>
-          </table>
-        </details>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-<br/>
 
 <!-- ───────────── 3. PARSIFY ───────────── -->
 <table width="100%">
   <thead>
     <tr>
-      <th align="left" width="60%"><code>▸ 03 // Parsify | AI-Powered Resume & Interview Prep Platform</code></th>
+      <th align="left" width="60%"><code>▸ 02 // Parsify | AI-Powered Resume & Interview Prep Platform</code></th>
       <th align="right" width="40%">
         <a href="https://github.com/shubhamkx34/Parsify-Resume_Analyzer"><img src="https://img.shields.io/badge/GitHub-Repo-1D4ED8?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=0B192C" alt="Repo" /></a>
         <!-- FILL: paste your live link -->
@@ -364,6 +305,68 @@
 </table>
 
 <br/>
+
+
+<!-- ───────────── 2. MULTI-AGENT RESEARCH ───────────── -->
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left" width="60%"><code>▸ 03 // Multi-Agent Research System | Autonomous Web Research & Report Generator</code></th>
+      <th align="right" width="40%">
+        <a href="https://github.com/shubhamkx34/Langchain-Multi-Agent-Research-System"><img src="https://img.shields.io/badge/GitHub-Repo-1D4ED8?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=0B192C" alt="Repo" /></a>
+        <a href="https://langchain-multi-agent-research-system-yfao.onrender.com/"><img src="https://img.shields.io/badge/Live-Demo-DC2626?style=for-the-badge&logo=googlechrome&logoColor=F8FAFC&labelColor=0B192C" alt="Live demo" /></a>
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td colspan="2" align="center">
+        <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B192C,35:B91C1C,65:1D4ED8,100:0B192C&height=2" alt="" />
+        <br/><br/>
+        <img src="./assets/pipeline.svg" width="900" alt="Pipeline: Topic to Search Agent to Reader Agent to Writer Chain to Critic Chain, with top-5 snippets feeding the Writer directly" />
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2">
+        <p>An autonomous web research and report generator combining tool-calling agents (Search, Reader) with structured LangChain (LCEL) chains (Writer, Critic) to research topics, synthesize sourced Markdown reports, and generate standardized 1–10 quality assessments.</p>
+        <p><code>Python</code> <code>LangChain (LCEL)</code> <code>Groq</code> <code>Tavily</code> <code>Trafilatura</code> <code>Readability-lxml</code> <code>BeautifulSoup4</code> <code>Streamlit</code></p>
+        <details>
+          <summary><b>🛡️ How it is built</b> (click to expand)</summary>
+          <br/>
+          <table width="100%">
+            <thead>
+              <tr>
+                <th align="left" width="24%">Decision</th>
+                <th align="left">What it does</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><b>Modular multi-agent workflow</b></td>
+                <td>Combines autonomous tool-calling agents (Search, Reader) with structured LCEL chains to automate end-to-end report generation and standardized 1–10 quality assessments (strengths, gaps, verdict).</td>
+              </tr>
+              <tr>
+                <td><b>Relevance-ranked ingestion</b></td>
+                <td>Filters direct <code>.pdf</code> links, retains 300-character broad snippets from the top 5 Tavily results, and deep-scrapes only the top 2 scored URLs with 5,000-character context caps to prevent token overflow.</td>
+              </tr>
+              <tr>
+                <td><b>3-tier HTML extractor</b></td>
+                <td>Fault-tolerant fallback pipeline (<code>Trafilatura</code> → <code>Readability-lxml</code> → <code>BeautifulSoup4</code>) with 200-character validity gates, boilerplate DOM stripping (<code>nav</code>, <code>footer</code>, <code>script</code>, <code>aside</code>), and timeout/empty-response fallbacks.</td>
+              </tr>
+              <tr>
+                <td><b>Live telemetry UI</b></td>
+                <td>Streamlit interface with live 4-stage progress tracking, raw scraper telemetry logs, and downloadable <code>.md</code> report export.</td>
+              </tr>
+            </tbody>
+          </table>
+        </details>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<br/>
+
 
 <!-- ───────────── 4. F90 MOTION ───────────── -->
 <table width="100%">
