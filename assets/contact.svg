@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 236" width="860" height="236" role="img" aria-label="Let&#39;s build something. Email shubhamkx34@gmail.com">
+  <defs>
+    <pattern id="c-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="#1e293b" opacity="0.7" />
+    </pattern>
+
+    <radialGradient id="cglow-blue" cx="18%" cy="50%" r="44%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.30" />
+      <stop offset="100%" stop-color="#0b0f17" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="cglow-red" cx="82%" cy="50%" r="44%">
+      <stop offset="0%" stop-color="#dc2626" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#0b0f17" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="c-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b0f17" stop-opacity="0" />
+      <stop offset="28%" stop-color="#2563eb" />
+      <stop offset="50%" stop-color="#f8fafc" />
+      <stop offset="72%" stop-color="#dc2626" />
+      <stop offset="100%" stop-color="#0b0f17" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="c-pill" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#94a3b8" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#dc2626" stop-opacity="0.9" />
+    </linearGradient>
+
+    <linearGradient id="c-text" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60a5fa" />
+      <stop offset="50%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#f87171" />
+    </linearGradient>
+
+    <filter id="c-glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="c-clip">
+      <rect x="2" y="2" width="856" height="232" rx="14" />
+    </clipPath>
+
+    <style>
+      .status { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11.5px; letter-spacing: 0.8px; fill: #94a3b8; }
+      .headline { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 25px; font-weight: 700; letter-spacing: 1px; fill: url(#c-text); }
+      .email { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 13.5px; font-weight: 700; letter-spacing: 0.6px; fill: #f8fafc; }
+      .pulse { animation: ping 2s ease-in-out infinite; }
+      .cursor { animation: blink 1s step-end infinite; }
+      @keyframes ping { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="856" height="232" rx="14" fill="#0b0f17" stroke="#1e293b" stroke-width="1.5" />
+
+  <g clip-path="url(#c-clip)">
+    <rect x="2" y="2" width="856" height="232" fill="url(#c-grid)" />
+    <rect x="2" y="2" width="856" height="232" fill="url(#cglow-blue)" />
+    <rect x="2" y="2" width="856" height="232" fill="url(#cglow-red)" />
+
+    <rect x="50" y="2" width="760" height="2.2" fill="url(#c-accent)" />
+    <rect x="50" y="231.8" width="760" height="2.2" fill="url(#c-accent)" />
+
+    
+    <path d="M 18,34 L 18,18 L 34,18" fill="none" stroke="#2563eb" stroke-width="1.8" opacity="0.85" />
+    <path d="M 826,18 L 842,18 L 842,34" fill="none" stroke="#dc2626" stroke-width="1.8" opacity="0.85" />
+    <path d="M 18,202 L 18,218 L 34,218" fill="none" stroke="#2563eb" stroke-width="1.8" opacity="0.85" />
+    <path d="M 826,218 L 842,218 L 842,202" fill="none" stroke="#dc2626" stroke-width="1.8" opacity="0.85" />
+
+    
+    <path id="cl" d="M 0,118 L 118,118 L 146,144 L 194,144" fill="none" stroke="#2563eb" stroke-width="1.4" stroke-opacity="0.4" />
+    <path id="cr" d="M 860,118 L 742,118 L 714,144 L 666,144" fill="none" stroke="#dc2626" stroke-width="1.4" stroke-opacity="0.4" />
+    <circle cx="194" cy="144" r="3" fill="#2563eb" filter="url(#c-glow)" />
+    <circle cx="666" cy="144" r="3" fill="#dc2626" filter="url(#c-glow)" />
+
+    <circle r="2.8" fill="#60a5fa" filter="url(#c-glow)">
+      <animateMotion dur="2.8s" repeatCount="indefinite"><mpath href="#cl" /></animateMotion>
+    </circle>
+    <circle r="2.8" fill="#f87171" filter="url(#c-glow)">
+      <animateMotion dur="2.8s" begin="0.5s" repeatCount="indefinite"><mpath href="#cr" /></animateMotion>
+    </circle>
+
+    
+    <circle cx="430" cy="54" r="28" fill="none" stroke="#1e293b" stroke-width="1.2" />
+    <circle cx="430" cy="54" r="21" fill="#0f172a" stroke="url(#c-pill)" stroke-width="1.4" />
+    <rect x="418" y="45.5" width="24" height="17" rx="2.5" fill="none" stroke="#e2e8f0" stroke-width="1.6" />
+    <path d="M 419,47 L 430,55.5 L 441,47" fill="none" stroke="#60a5fa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+
+    
+    <circle cx="272" cy="100" r="3.2" fill="#22c55e" class="pulse" filter="url(#c-glow)" />
+    <text x="436" y="104" text-anchor="middle" class="status">// ideas · collaborations · opportunities</text>
+
+    
+    <text x="422" y="144" text-anchor="middle" class="headline">Let's build something</text>
+    <rect x="594" y="123" width="10" height="23" rx="2" fill="#ef4444" class="cursor" filter="url(#c-glow)" />
+
+    
+    <rect x="292" y="166" width="276" height="40" rx="20" fill="#0f172a" fill-opacity="0.92" stroke="url(#c-pill)" stroke-width="1.5" />
+    <text x="430" y="191" text-anchor="middle" class="email">shubhamkx34@gmail.com</text>
+  </g>
+</svg>
