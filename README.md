@@ -5,7 +5,7 @@
   SETUP
 1. Put this file at the repo root as README.md
 2. Put your SVG files into an assets folder in the same repo:
-     whoami, contact, pipeline, threadsync, threadsync-cicd, parsify, f90, vaultdrop
+     header, divider, footer, whoami, contact, pipeline, threadsync, threadsync-cicd, parsify, vigilcortex, f90, vaultdrop
 
   FILL
   Search this file for FILL or YOUR_ to find every field you need to edit.
@@ -15,10 +15,8 @@
 <!-- ═════════════════════════  HEADER  ═════════════════════════ -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=slice&color=0:0B192C,35:1D4ED8,72:B91C1C,100:450A0A&height=240&section=header&text=Shubham%20Kumar&fontSize=50&fontColor=F8FAFC&fontAlignY=36&animation=fadeIn&desc=Full-Stack%20Developer%20%7C%20Agentic%20AI%20Engineer&descSize=18&descAlignY=56" alt="header" />
-<div align="center">
 <a href="https://github.com/shubhamkx34">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=E63946&center=true&vCenter=true&width=640&height=40&lines=Building+Agentic+AI+Systems+with+LangGraph;Multi-Agent+Pipelines+%7C+CRAG+%7C+MCP+%7C+HITL;MERN+Stack+%26+Secure+REST+APIs;ECE+by+degree.+Agentic+Full-Stack+by+craft." alt="Typing SVG" />
+  <img width="100%" src="./assets/header.svg" alt="Shubham Kumar — Full-Stack Developer | Agentic AI Engineer" />
 </a>
 
 <br/><br/>
@@ -26,18 +24,18 @@
 
 
 <!--
-<a href="mailto:shubhamkx34@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact-DC2626?style=for-the-badge&logo=gmail&logoColor=F8FAFC&labelColor=0B192C" alt="Gmail" /></a>
+<a href="mailto:shubhamkx34@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact-DC2626?style=for-the-badge&logo=gmail&logoColor=F8FAFC&labelColor=0B0F17" alt="Gmail" /></a>
 -->
 
 <!-- OPTIONAL: remove the comment markers to add more
-<a href="https://x.com/YOUR_HANDLE"><img src="https://img.shields.io/badge/X-Follow-1D4ED8?style=for-the-badge&logo=x&logoColor=F8FAFC&labelColor=0B192C" alt="X" /></a>
-<a href="https://leetcode.com/u/YOUR_HANDLE"><img src="https://img.shields.io/badge/LeetCode-Profile-DC2626?style=for-the-badge&logo=leetcode&logoColor=F8FAFC&labelColor=0B192C" alt="LeetCode" /></a>
+<a href="https://x.com/YOUR_HANDLE"><img src="https://img.shields.io/badge/X-Follow-2563EB?style=for-the-badge&logo=x&logoColor=F8FAFC&labelColor=0B0F17" alt="X" /></a>
+<a href="https://leetcode.com/u/YOUR_HANDLE"><img src="https://img.shields.io/badge/LeetCode-Profile-DC2626?style=for-the-badge&logo=leetcode&logoColor=F8FAFC&labelColor=0B0F17" alt="LeetCode" /></a>
 -->
 
 </div>
 
 <br/>
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B192C,30:2563EB,50:F8FAFC,70:DC2626,100:0B192C&height=3" alt="" />
+<img width="100%" src="./assets/divider.svg" alt="" />
 <br/>
 
 <!-- ═════════════════════════  WHOAMI  ═════════════════════════ -->
@@ -50,7 +48,7 @@
 <table width="100%">
   <tr>
     <td align="center">
-      <img src="./assets/whoami.svg" width="860" alt="Terminal: whoami and profile.rs for Shubham Kumar" />
+      <img src="./assets/whoami.svg" width="860" alt="Terminal: whoami and main.rs for Shubham Kumar" />
     </td>
   </tr>
 </table>
@@ -74,7 +72,7 @@
 -->
 
 <br/>
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B192C,30:DC2626,50:F8FAFC,70:2563EB,100:0B192C&height=3" alt="" />
+<img width="100%" src="./assets/divider.svg" alt="" />
 <br/>
 
 <!-- ═════════════════════════  TECH STACK  ═════════════════════════ -->
@@ -87,62 +85,71 @@
     <td align="center" width="170"><b>Languages</b></td>
     <td>
       <img align="middle" src="https://skillicons.dev/icons?i=cpp,c,py,js,ts,html,css,rust&theme=dark" alt="languages" />
-      <img align="middle" src="https://img.shields.io/badge/Solidity-0d1117?style=for-the-badge&logo=solidity&logoColor=white" alt="Solidity" />
+      <img align="middle" src="https://img.shields.io/badge/Solidity-0B0F17?style=for-the-badge&logo=solidity&logoColor=F8FAFC" alt="Solidity" />
     </td>
   </tr>
   <tr>
     <td align="center"><b>Frontend</b></td>
     <td>
-      <img align="middle" src="https://skillicons.dev/icons?i=react,tailwind&theme=dark" alt="frontend" />
-      <img align="middle" src="https://img.shields.io/badge/GSAP-0d1117?style=for-the-badge&logo=greensock&logoColor=88CE02" alt="GSAP" />
+      <img align="middle" src="https://skillicons.dev/icons?i=react,vite,tailwind&theme=dark" alt="frontend" />
+      <img align="middle" src="https://img.shields.io/badge/GSAP-0B0F17?style=for-the-badge&logo=greensock&logoColor=88CE02" alt="GSAP" />
+      <img align="middle" src="https://img.shields.io/badge/React%20Router-0B0F17?style=for-the-badge&logo=reactrouter&logoColor=EF4444" alt="React Router" />
+      <img align="middle" src="https://img.shields.io/badge/Web%20Speech%20API-0B0F17?style=for-the-badge&logoColor=F8FAFC" alt="Web Speech API" />
     </td>
   </tr>
   <tr>
     <td align="center"><b>Backend &amp; Auth</b></td>
     <td>
       <img align="middle" src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" alt="backend" />
-      <img align="middle" src="https://img.shields.io/badge/JWT-0d1117?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
-      <img align="middle" src="https://img.shields.io/badge/bcrypt-0d1117?style=for-the-badge&logoColor=white" alt="bcrypt" />
-      <img align="middle" src="https://img.shields.io/badge/Cloudinary-0d1117?style=for-the-badge&logo=cloudinary&logoColor=3448C5" alt="Cloudinary" />
+      <img align="middle" src="https://img.shields.io/badge/JWT-0B0F17?style=for-the-badge&logo=jsonwebtokens&logoColor=F8FAFC" alt="JWT" />
+      <img align="middle" src="https://img.shields.io/badge/bcrypt-0B0F17?style=for-the-badge&logoColor=F8FAFC" alt="bcrypt" />
+      <img align="middle" src="https://img.shields.io/badge/Cloudinary-0B0F17?style=for-the-badge&logo=cloudinary&logoColor=3B82F6" alt="Cloudinary" />
+      <img align="middle" src="https://img.shields.io/badge/SSE-0B0F17?style=for-the-badge&logoColor=F8FAFC" alt="SSE" />
+      <img align="middle" src="https://img.shields.io/badge/Zod-0B0F17?style=for-the-badge&logo=zod&logoColor=3B82F6" alt="Zod" />
+      <img align="middle" src="https://img.shields.io/badge/Puppeteer-0B0F17?style=for-the-badge&logo=puppeteer&logoColor=40B5A4" alt="Puppeteer" />
     </td>
   </tr>
   <tr>
     <td align="center"><b>Databases</b></td>
     <td>
       <img align="middle" src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,sqlite&theme=dark" alt="databases" />
-      <img align="middle" src="https://img.shields.io/badge/PGVector-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PGVector" />
-      <img align="middle" src="https://img.shields.io/badge/ChromaDB-0d1117?style=for-the-badge&logoColor=white" alt="ChromaDB" />
-      <img align="middle" src="https://img.shields.io/badge/FAISS-0d1117?style=for-the-badge&logoColor=white" alt="FAISS" />
+      <img align="middle" src="https://img.shields.io/badge/PGVector-0B0F17?style=for-the-badge&logo=postgresql&logoColor=3B82F6" alt="PGVector" />
+      <img align="middle" src="https://img.shields.io/badge/ChromaDB-0B0F17?style=for-the-badge&logoColor=F8FAFC" alt="ChromaDB" />
+      <img align="middle" src="https://img.shields.io/badge/FAISS-0B0F17?style=for-the-badge&logoColor=F8FAFC" alt="FAISS" />
     </td>
   </tr>
   <tr>
     <td align="center"><b>AI &amp; Agentic</b></td>
     <td>
-      <img align="middle" src="https://img.shields.io/badge/LangChain-0d1117?style=for-the-badge&logo=langchain&logoColor=1C3C3C&labelColor=0d1117" alt="LangChain" />
-      <img align="middle" src="https://img.shields.io/badge/LangGraph-0d1117?style=for-the-badge&logoColor=white" alt="LangGraph" />
-      <img align="middle" src="https://img.shields.io/badge/LangSmith-0d1117?style=for-the-badge&logoColor=white" alt="LangSmith" />
-      <img align="middle" src="https://img.shields.io/badge/MCP-0d1117?style=for-the-badge&logoColor=white" alt="MCP" />
-      <img align="middle" src="https://img.shields.io/badge/Pydantic-0d1117?style=for-the-badge&logo=pydantic&logoColor=E92063" alt="Pydantic" />
-      <img align="middle" src="https://img.shields.io/badge/Groq-0d1117?style=for-the-badge&logoColor=white" alt="Groq" />
-      <img align="middle" src="https://img.shields.io/badge/Streamlit-0d1117?style=for-the-badge&logo=streamlit&logoColor=FF4B4B" alt="Streamlit" />
+      <img align="middle" src="https://img.shields.io/badge/LangChain-0B0F17?style=for-the-badge&logo=langchain&logoColor=60A5FA&labelColor=0B0F17" alt="LangChain" />
+      <img align="middle" src="https://img.shields.io/badge/LangGraph-0B0F17?style=for-the-badge&logoColor=F8FAFC" alt="LangGraph" />
+      <img align="middle" src="https://img.shields.io/badge/LangSmith-0B0F17?style=for-the-badge&logoColor=F8FAFC" alt="LangSmith" />
+      <img align="middle" src="https://img.shields.io/badge/MCP-0B0F17?style=for-the-badge&logoColor=F8FAFC" alt="MCP" />
+      <img align="middle" src="https://img.shields.io/badge/Pydantic-0B0F17?style=for-the-badge&logo=pydantic&logoColor=EF4444" alt="Pydantic" />
+      <img align="middle" src="https://img.shields.io/badge/Groq-0B0F17?style=for-the-badge&logoColor=F8FAFC" alt="Groq" />
+      <img align="middle" src="https://img.shields.io/badge/Gemini%20Vision-0B0F17?style=for-the-badge&logo=googlegemini&logoColor=60A5FA" alt="Gemini Vision" />
     </td>
   </tr>
   <tr>
     <td align="center"><b>Web Scraping</b></td>
     <td>
-      <img align="middle" src="https://img.shields.io/badge/Trafilatura-0d1117?style=for-the-badge&logoColor=white" alt="Trafilatura" />
-      <img align="middle" src="https://img.shields.io/badge/BeautifulSoup-0d1117?style=for-the-badge&logoColor=white" alt="BeautifulSoup" />
-      <img align="middle" src="https://img.shields.io/badge/Readability-0d1117?style=for-the-badge&logoColor=white" alt="Readability" />
+      <img align="middle" src="https://img.shields.io/badge/Trafilatura-0B0F17?style=for-the-badge&logoColor=F8FAFC" alt="Trafilatura" />
+      <img align="middle" src="https://img.shields.io/badge/BeautifulSoup-0B0F17?style=for-the-badge&logoColor=F8FAFC" alt="BeautifulSoup" />
+      <img align="middle" src="https://img.shields.io/badge/Readability-0B0F17?style=for-the-badge&logoColor=F8FAFC" alt="Readability" />
     </td>
   </tr>
   <tr>
     <td align="center"><b>DevOps &amp; Tools</b></td>
-    <td><img align="middle" src="https://skillicons.dev/icons?i=docker,aws,githubactions,git,github,postman&theme=dark" alt="devops" /></td>
+    <td>
+      <img align="middle" src="https://skillicons.dev/icons?i=docker,aws,githubactions,git,github,postman&theme=dark" alt="devops" />
+      <img align="middle" src="https://img.shields.io/badge/Vercel-0B0F17?style=for-the-badge&logo=vercel&logoColor=F8FAFC" alt="Vercel" />
+      <img align="middle" src="https://img.shields.io/badge/Render-0B0F17?style=for-the-badge&logo=render&logoColor=F8FAFC" alt="Render" />
+    </td>
   </tr>
 </table>
 
 <br/>
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B192C,30:DC2626,50:F8FAFC,70:2563EB,100:0B192C&height=3" alt="" />
+<img width="100%" src="./assets/divider.svg" alt="" />
 <br/>
 
 <!-- ═════════════════════════  PROJECTS  ═════════════════════════ -->
@@ -155,18 +162,18 @@
 <table width="100%">
   <thead>
     <tr>
-      <th align="left" width="60%"><code>▸ 01 // ThreadSync AI | Stateful Agentic System with CRAG, MCP & HITL</code></th>
-      <th align="right" width="40%">
-        <a href="https://github.com/shubhamkx34/ThreadSync-AI"><img src="https://img.shields.io/badge/GitHub-Repo-1D4ED8?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=0B192C" alt="Repo" /></a>
+      <th align="left" width="72%"><code>▸ 01 // ThreadSync AI | Stateful Agentic System with CRAG, MCP &amp; HITL</code></th>
+      <th align="right" width="28%">
+        <a href="https://github.com/shubhamkx34/ThreadSync-AI"><img src="https://img.shields.io/badge/GitHub-Repo-2563EB?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=0B0F17" alt="Repo" /></a>
         <!-- FILL: paste your live link -->
-        <a href="https://threadsync-ai.onrender.com/"><img src="https://img.shields.io/badge/Live-Demo-DC2626?style=for-the-badge&logo=googlechrome&logoColor=F8FAFC&labelColor=0B192C" alt="Live demo" /></a>
+        <a href="https://threadsync-ai.onrender.com/"><img src="https://img.shields.io/badge/Live-Demo-DC2626?style=for-the-badge&logo=googlechrome&logoColor=F8FAFC&labelColor=0B0F17" alt="Live demo" /></a>
       </th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td colspan="2" align="center">
-        <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B192C,35:1D4ED8,65:B91C1C,100:0B192C&height=2" alt="" />
+        <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0F17,30:2563EB,50:F8FAFC,70:DC2626,100:0B0F17&height=2" alt="" />
         <br/><br/>
         <img src="./assets/threadsync.svg" width="900" alt="ThreadSync AI: User to FastAPI + Web Speech API UI to LangGraph multi-LLM agent, calling Tavily Remote MCP, stock and weather tools, Corrective RAG with NeonDB PGVector, and HITL purchase approval with Neon PostgreSQL checkpointing" />
       </td>
@@ -245,22 +252,22 @@
 <br/>
 
 
-<!-- ───────────── 3. PARSIFY ───────────── -->
+<!-- ───────────── 2. PARSIFY ───────────── -->
 <table width="100%">
   <thead>
     <tr>
-      <th align="left" width="60%"><code>▸ 02 // Parsify | AI-Powered Resume & Interview Prep Platform</code></th>
-      <th align="right" width="40%">
-        <a href="https://github.com/shubhamkx34/Parsify-Resume_Analyzer"><img src="https://img.shields.io/badge/GitHub-Repo-1D4ED8?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=0B192C" alt="Repo" /></a>
+      <th align="left" width="72%"><code>▸ 02 // Parsify | AI-Powered Resume &amp; Interview Prep Platform</code></th>
+      <th align="right" width="28%">
+        <a href="https://github.com/shubhamkx34/Parsify-Resume_Analyzer"><img src="https://img.shields.io/badge/GitHub-Repo-2563EB?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=0B0F17" alt="Repo" /></a>
         <!-- FILL: paste your live link -->
-        <a href="https://parsify-analyzer.vercel.app/login"><img src="https://img.shields.io/badge/Live-Demo-DC2626?style=for-the-badge&logo=googlechrome&logoColor=F8FAFC&labelColor=0B192C" alt="Live demo" /></a>
+        <a href="https://parsify-analyzer.vercel.app/login"><img src="https://img.shields.io/badge/Live-Demo-DC2626?style=for-the-badge&logo=googlechrome&logoColor=F8FAFC&labelColor=0B0F17" alt="Live demo" /></a>
       </th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td colspan="2" align="center">
-        <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B192C,35:1D4ED8,65:B91C1C,100:0B192C&height=2" alt="" />
+        <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0F17,30:DC2626,50:F8FAFC,70:2563EB,100:0B0F17&height=2" alt="" />
         <br/><br/>
         <img src="./assets/parsify.svg" width="900" alt="Parsify: inputs to React client to Express API to AI service to Zod validation to MongoDB, then report, Puppeteer and PDF, with the Home, Feature, Processing, Report route flow" />
       </td>
@@ -307,21 +314,87 @@
 <br/>
 
 
-<!-- ───────────── 2. MULTI-AGENT RESEARCH ───────────── -->
+<!-- ───────────── 3. VIGILCORTEX ───────────── -->
 <table width="100%">
   <thead>
     <tr>
-      <th align="left" width="60%"><code>▸ 03 // Multi-Agent Research System | Autonomous Web Research & Report Generator</code></th>
-      <th align="right" width="40%">
-        <a href="https://github.com/shubhamkx34/Langchain-Multi-Agent-Research-System"><img src="https://img.shields.io/badge/GitHub-Repo-1D4ED8?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=0B192C" alt="Repo" /></a>
-        <a href="https://langchain-multi-agent-research-system-yfao.onrender.com/"><img src="https://img.shields.io/badge/Live-Demo-DC2626?style=for-the-badge&logo=googlechrome&logoColor=F8FAFC&labelColor=0B192C" alt="Live demo" /></a>
+      <th align="left" width="72%"><code>▸ 03 // VigilCortex | Autonomous Drone Security &amp; Incident Analyst Agent</code></th>
+      <th align="right" width="28%">
+        <a href="https://github.com/shubhamkx34/VigilCortex-Drone_Security_Agentic_System"><img src="https://img.shields.io/badge/GitHub-Repo-2563EB?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=0B0F17" alt="Repo" /></a>
+        <!-- FILL: paste your live link -->
+        <a href="YOUR_RENDER_URL"><img src="https://img.shields.io/badge/Live-Demo-DC2626?style=for-the-badge&logo=googlechrome&logoColor=F8FAFC&labelColor=0B0F17" alt="Live demo" /></a>
       </th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td colspan="2" align="center">
-        <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B192C,35:B91C1C,65:1D4ED8,100:0B192C&height=2" alt="" />
+        <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0F17,30:2563EB,50:F8FAFC,70:DC2626,100:0B0F17&height=2" alt="" />
+        <br/><br/>
+        <img src="./assets/vigilcortex.svg" width="900" alt="VigilCortex: scenarios.json dataset and Operator UI to FastAPI, Patrol and LangGraph Agent with Neon PostgreSQL PGVector, Tier-1 Safety Rules, Gemini Vision, Hybrid Retrieval, HITL approvals, and Render auto-deployment" />
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2">
+        <p>An event-driven autonomous drone security and incident-analyst platform built with FastAPI and LangGraph. Streams simulated 4-zone patrol telemetry from <code>data/scenarios.json</code> over SSE, separates sub-2 ms deterministic flight-safety overrides from Groq contextual threat reasoning and Human-in-the-Loop (HITL) approvals, supports Gemini Vision image ingestion, dual-indexes patrol logs in Neon PostgreSQL and PGVector, and is validated with LangSmith evaluations. Deployed on Render.</p>
+        <p><code>Python</code> <code>FastAPI</code> <code>LangGraph</code> <code>PostgreSQL (PGVector)</code> <code>LangSmith</code> <code>Gemini Vision</code> <code>Groq</code> <code>Pydantic</code> <code>SSE</code> <code>Tailwind CSS</code> <code>Render</code></p>
+        <details>
+          <summary><b>🛡️ How it is built</b> (click to expand)</summary>
+          <br/>
+          <table width="100%">
+            <thead>
+              <tr>
+                <th align="left" width="24%">Decision</th>
+                <th align="left">What it does</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><b>Simulated patrol engine</b></td>
+                <td>Loads 4-zone facility patrol scenarios from <code>data/scenarios.json</code> via <code>scenario_engine.py</code> and <code>patrol_feature.py</code>, streaming time-synced telemetry and incident frames to <code>templates/index.html</code> over FastAPI SSE (<code>main.py</code>).</td>
+              </tr>
+              <tr>
+                <td><b>Deterministic safety rules</b></td>
+                <td>Separates sub-2 ms zero-permission flight overrides in <code>alert_rules.py</code> (<code>&lt;10m</code> auto-climb, <code>&lt;=5%</code> emergency landing) from Groq contextual threat reasoning and HITL low-battery operator prompts.</td>
+              </tr>
+              <tr>
+                <td><b>Vision &amp; dual indexing</b></td>
+                <td>Processes uploaded aerial imagery with Gemini Vision (<code>vision_feature.py</code>), validates payloads with Pydantic (<code>schemas.py</code>), and stores session-isolated records in Neon PostgreSQL (exact SQL/JSONB filters) alongside 768-dim embeddings in <code>PGVector</code> (<code>indexer_feature.py</code>).</td>
+              </tr>
+              <tr>
+                <td><b>Stateful analyst &amp; HITL</b></td>
+                <td>LangGraph analyst agent (<code>agent.py</code>) queries patrol history via hybrid SQL and semantic tools (<code>tools_feature.py</code>) and pauses guard dispatch actions via <code>interrupt()</code> in <code>HITL_feature.py</code> until an operator approves or declines.</td>
+              </tr>
+              <tr>
+                <td><b>LangSmith evals &amp; Render</b></td>
+                <td>Validated via <code>Test/eval_dataset.py</code> and <code>Test/run_eval.py</code> achieving <b>100%</b> alert and safety-command accuracy (<b>0.7 ms</b> median latency) and <b>86.9%</b> analyst answer correctness via a Pydantic judge; auto-deployed on Render from GitHub <code>main</code>.</td>
+              </tr>
+            </tbody>
+          </table>
+        </details>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<br/>
+
+
+<!-- ───────────── 4. MULTI-AGENT RESEARCH ───────────── -->
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left" width="72%"><code>▸ 04 // Multi-Agent Research System | Autonomous Web Research &amp; Report Generator</code></th>
+      <th align="right" width="28%">
+        <a href="https://github.com/shubhamkx34/Langchain-Multi-Agent-Research-System"><img src="https://img.shields.io/badge/GitHub-Repo-2563EB?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=0B0F17" alt="Repo" /></a>
+        <a href="https://langchain-multi-agent-research-system-yfao.onrender.com/"><img src="https://img.shields.io/badge/Live-Demo-DC2626?style=for-the-badge&logo=googlechrome&logoColor=F8FAFC&labelColor=0B0F17" alt="Live demo" /></a>
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td colspan="2" align="center">
+        <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0F17,30:DC2626,50:F8FAFC,70:2563EB,100:0B0F17&height=2" alt="" />
         <br/><br/>
         <img src="./assets/pipeline.svg" width="900" alt="Pipeline: Topic to Search Agent to Reader Agent to Writer Chain to Critic Chain, with top-5 snippets feeding the Writer directly" />
       </td>
@@ -368,22 +441,22 @@
 <br/>
 
 
-<!-- ───────────── 4. F90 MOTION ───────────── -->
+<!-- ───────────── 5. F90 MOTION ───────────── -->
 <table width="100%">
   <thead>
     <tr>
-      <th align="left" width="60%"><code>▸ 04 // F90 Motion | Interactive Web Telemetry Application</code></th>
-      <th align="right" width="40%">
-        <a href="https://github.com/shubhamkx34/F90-Motion"><img src="https://img.shields.io/badge/GitHub-Repo-1D4ED8?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=0B192C" alt="Repo" /></a>
+      <th align="left" width="72%"><code>▸ 05 // F90 Motion | Interactive Web Telemetry Application</code></th>
+      <th align="right" width="28%">
+        <a href="https://github.com/shubhamkx34/F90-Motion"><img src="https://img.shields.io/badge/GitHub-Repo-2563EB?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=0B0F17" alt="Repo" /></a>
         <!-- FILL: paste your live link -->
-        <a href="https://f90-motion.netlify.app/"><img src="https://img.shields.io/badge/Live-Demo-DC2626?style=for-the-badge&logo=googlechrome&logoColor=F8FAFC&labelColor=0B192C" alt="Live demo" /></a>
+        <a href="https://f90-motion.netlify.app/"><img src="https://img.shields.io/badge/Live-Demo-DC2626?style=for-the-badge&logo=googlechrome&logoColor=F8FAFC&labelColor=0B0F17" alt="Live demo" /></a>
       </th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td colspan="2" align="center">
-        <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B192C,35:B91C1C,65:1D4ED8,100:0B192C&height=2" alt="" />
+        <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0F17,30:2563EB,50:F8FAFC,70:DC2626,100:0B0F17&height=2" alt="" />
         <br/><br/>
         <img src="./assets/f90.svg" width="900" alt="F90 Motion: footage compressed with HandBrake, stored in an assets repo, served by jsDelivr CDN into a React and Vite app with GSAP page transitions, ScrollTrigger and scroll-mapped image sequences" />
       </td>
@@ -429,15 +502,15 @@
 
 <br/>
 
-<!-- ───────────── 5. VAULTDROP ───────────── -->
+<!-- ───────────── 6. VAULTDROP ───────────── -->
 <table width="100%">
   <thead>
     <tr>
-      <th align="left" width="60%"><code>▸ 05 // Vaultdrop</code></th>
-      <th align="right" width="40%">
-        <a href="https://github.com/shubhamkx34/VaultDrop"><img src="https://img.shields.io/badge/GitHub-Repo-1D4ED8?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=0B192C" alt="Repo" /></a>
+      <th align="left" width="72%"><code>▸ 06 // Vaultdrop</code></th>
+      <th align="right" width="28%">
+        <a href="https://github.com/shubhamkx34/VaultDrop"><img src="https://img.shields.io/badge/GitHub-Repo-2563EB?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=0B0F17" alt="Repo" /></a>
         <!-- OPTIONAL: remove the comment markers if you deploy it
-        <a href="YOUR_VAULTDROP_LIVE_LINK"><img src="https://img.shields.io/badge/Live-Demo-DC2626?style=for-the-badge&logo=googlechrome&logoColor=F8FAFC&labelColor=0B192C" alt="Live demo" /></a>
+        <a href="YOUR_VAULTDROP_LIVE_LINK"><img src="https://img.shields.io/badge/Live-Demo-DC2626?style=for-the-badge&logo=googlechrome&logoColor=F8FAFC&labelColor=0B0F17" alt="Live demo" /></a>
         -->
       </th>
     </tr>
@@ -445,7 +518,7 @@
   <tbody>
     <tr>
       <td colspan="2" align="center">
-        <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B192C,35:1D4ED8,65:B91C1C,100:0B192C&height=2" alt="" />
+        <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0F17,30:DC2626,50:F8FAFC,70:2563EB,100:0B0F17&height=2" alt="" />
         <br/><br/>
         <img src="./assets/vaultdrop.svg" width="900" alt="VaultDrop: browser, input validation, bcrypt, JWT cookie and auth guard, then Multer upload to Cloudinary, metadata in MongoDB, per-user file list and streamed download" />
       </td>
@@ -502,7 +575,7 @@
 </table>
 
 <br/>
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B192C,30:DC2626,50:F8FAFC,70:2563EB,100:0B192C&height=3" alt="" />
+<img width="100%" src="./assets/divider.svg" alt="" />
 <br/>
 
 <!-- ═════════════════════════  CONTACT  ═════════════════════════ -->
@@ -518,9 +591,9 @@
         <img src="./assets/contact.svg" width="860" alt="Let's build something. Email shubhamkx34@gmail.com" />
       </a>
       <br/><br/>
-     
+    </td>
   </tr>
 </table>
 
 <br/>
-<img width="100%" src="https://capsule-render.vercel.app/api?type=slice&color=0:450A0A,30:B91C1C,68:1D4ED8,100:0B192C&height=110&section=footer" alt="footer" />
+<img width="100%" src="./assets/footer.svg" alt="footer" />
