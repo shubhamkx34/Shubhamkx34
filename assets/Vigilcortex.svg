@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-label="VigilCortex Simulated Patrol Architecture and Render Deployment">
+  <defs>
+    <pattern id="dot-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#1e2633" />
+    </pattern>
+
+    <style>
+      .title { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12.5px; font-weight: 700; fill: #e6edf3; }
+      .sub { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10px; fill: #8b949e; }
+      .cap { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10.5px; fill: #7d8590; }
+      .flow { fill: none; stroke-width: 1.6; stroke-dasharray: 5 5; animation: dash 1.2s linear infinite; }
+      @keyframes dash { to { stroke-dashoffset: -20; } }
+    </style>
+
+    <marker id="arr-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#8b949e" />
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#f85149" />
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#58a6ff" />
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#a371f7" />
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2dd4bf" />
+    </marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#f0883e" />
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#3fb950" />
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#d29922" />
+    </marker>
+    <marker id="arr-pink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#db61a2" />
+    </marker>
+    <marker id="arr-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#7c86ff" />
+    </marker>
+  </defs>
+
+  
+  <rect x="2" y="2" width="956" height="436" rx="12" fill="#0d1117" stroke="#262c36" stroke-width="1.5" />
+  <rect x="3" y="3" width="954" height="434" rx="11" fill="url(#dot-grid)" />
+
+  
+  
+  <path class="flow" d="M 172,127 C 194,127 192,156 210,156" stroke="#8b949e" marker-end="url(#arr-gray)" />
+
+  
+  <path class="flow" d="M 172,209 C 194,209 192,182 210,182" stroke="#f85149" marker-end="url(#arr-red)" />
+
+  
+  <path class="flow" d="M 330,169 L 364,169" stroke="#a371f7" marker-end="url(#arr-purple)" />
+
+  
+  <path class="flow" d="M 449,125 L 449,83" stroke="#2dd4bf" marker-start="url(#arr-teal)" marker-end="url(#arr-teal)" />
+
+  
+  <path class="flow" d="M 430,210 C 415,278 145,278 115,241" stroke="#f85149" marker-end="url(#arr-red)" />
+  <text x="275" y="286" text-anchor="middle" class="cap">SSE live telemetry, alerts &amp; Q&amp;A</text>
+
+  
+  <path id="p-rules" class="flow" d="M 532,169 C 560,169 554,50 580,50" stroke="#58a6ff" marker-end="url(#arr-blue)" />
+  <path id="p-vision" class="flow" d="M 532,169 C 556,169 556,122 580,122" stroke="#f0883e" marker-end="url(#arr-orange)" />
+  <path id="p-search" class="flow" d="M 532,169 C 556,169 556,194 580,194" stroke="#3fb950" marker-end="url(#arr-green)" />
+  <path id="p-hitl" class="flow" d="M 535,169 C 560,169 554,266 580,266" stroke="#d29922" marker-start="url(#arr-amber)" marker-end="url(#arr-amber)" />
+
+  
+  <circle r="3" fill="#58a6ff">
+    <animateMotion dur="1.9s" repeatCount="indefinite"><mpath href="#p-rules" /></animateMotion>
+  </circle>
+  <circle r="3" fill="#f0883e">
+    <animateMotion dur="2.2s" repeatCount="indefinite"><mpath href="#p-vision" /></animateMotion>
+  </circle>
+  <circle r="3" fill="#3fb950">
+    <animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#p-search" /></animateMotion>
+  </circle>
+  <circle r="3" fill="#d29922">
+    <animateMotion dur="2.6s" repeatCount="indefinite"><mpath href="#p-hitl" /></animateMotion>
+  </circle>
+
+  
+  <path class="flow" d="M 781,266 L 809,266" stroke="#db61a2" marker-start="url(#arr-pink)" marker-end="url(#arr-pink)" />
+
+  <text x="680" y="314" text-anchor="middle" class="cap">rules, vision, tools &amp; HITL</text>
+
+  
+  
+  <g>
+    <rect x="22" y="98" width="150" height="58" rx="10" fill="#11161d" stroke="#6e7681" stroke-width="1.5" />
+    <text x="97" y="123" text-anchor="middle" class="title">scenarios.json</text>
+    <text x="97" y="141" text-anchor="middle" class="sub">4-zone drone dataset</text>
+  </g>
+
+  
+  <g>
+    <rect x="22" y="180" width="150" height="58" rx="10" fill="#11161d" stroke="#f85149" stroke-width="1.5" />
+    <text x="97" y="205" text-anchor="middle" class="title">Operator UI</text>
+    <text x="97" y="223" text-anchor="middle" class="sub">index.html · map · SSE</text>
+  </g>
+
+  
+  <g>
+    <rect x="212" y="138" width="118" height="62" rx="10" fill="#11161d" stroke="#3fb950" stroke-width="1.5" />
+    <text x="271" y="164" text-anchor="middle" class="title">FastAPI</text>
+    <text x="271" y="182" text-anchor="middle" class="sub">main.py · engine</text>
+  </g>
+
+  
+  <g>
+    <rect x="361" y="22" width="176" height="58" rx="10" fill="#11161d" stroke="#2dd4bf" stroke-width="1.5" />
+    <text x="449" y="47" text-anchor="middle" class="title">Neon PostgreSQL</text>
+    <text x="449" y="65" text-anchor="middle" class="sub">PGVector · SQL / JSONB</text>
+  </g>
+
+  
+  <g>
+    <rect x="366" y="128" width="166" height="82" rx="10" fill="#11161d" stroke="#a371f7" stroke-width="1.5" />
+    <text x="449" y="152" text-anchor="middle" class="title">Patrol &amp; Agent</text>
+    <text x="449" y="171" text-anchor="middle" class="sub">LangGraph · Groq 120B</text>
+    <text x="449" y="188" text-anchor="middle" class="sub">LangSmith · Pydantic</text>
+  </g>
+
+  
+  <g>
+    <rect x="582" y="22" width="196" height="56" rx="10" fill="#11161d" stroke="#58a6ff" stroke-width="1.5" />
+    <text x="680" y="46" text-anchor="middle" class="title">Safety Rules (&lt;2ms)</text>
+    <text x="680" y="64" text-anchor="middle" class="sub">alert_rules · climb/land</text>
+  </g>
+
+  
+  <g>
+    <rect x="582" y="94" width="196" height="56" rx="10" fill="#11161d" stroke="#f0883e" stroke-width="1.5" />
+    <text x="680" y="118" text-anchor="middle" class="title">Gemini Vision</text>
+    <text x="680" y="136" text-anchor="middle" class="sub">vision_feature · uploads</text>
+  </g>
+
+  
+  <g>
+    <rect x="582" y="166" width="196" height="56" rx="10" fill="#11161d" stroke="#3fb950" stroke-width="1.5" />
+    <text x="680" y="190" text-anchor="middle" class="title">Hybrid Retrieval</text>
+    <text x="680" y="208" text-anchor="middle" class="sub">tools_feature · SQL + Vec</text>
+  </g>
+
+  
+  <g>
+    <rect x="582" y="238" width="196" height="56" rx="10" fill="#11161d" stroke="#d29922" stroke-width="1.5" />
+    <text x="680" y="262" text-anchor="middle" class="title">HITL Approvals</text>
+    <text x="680" y="280" text-anchor="middle" class="sub">HITL_feature · interrupt()</text>
+  </g>
+
+  
+  <g>
+    <rect x="812" y="238" width="126" height="56" rx="10" fill="#11161d" stroke="#db61a2" stroke-width="1.5" />
+    <text x="875" y="262" text-anchor="middle" class="title">Human</text>
+    <text x="875" y="280" text-anchor="middle" class="sub">Approve · Decline</text>
+  </g>
+
+  
+  <line x1="22" y1="330" x2="938" y2="330" stroke="#262c36" stroke-width="1.2" stroke-dasharray="5 6" />
+  <text x="24" y="349" class="cap">Deployment · every push to main</text>
+
+  
+  <path class="flow" d="M 218,390 L 260,390" stroke="#7c86ff" marker-end="url(#arr-indigo)" />
+  <path class="flow" d="M 458,390 L 500,390" stroke="#2dd4bf" marker-end="url(#arr-teal)" />
+  <path class="flow" d="M 698,390 L 740,390" stroke="#3fb950" marker-end="url(#arr-green)" />
+
+  
+  <g>
+    <rect x="22" y="362" width="196" height="56" rx="10" fill="#11161d" stroke="#6e7681" stroke-width="1.5" />
+    <text x="120" y="386" text-anchor="middle" class="title">git push</text>
+    <text x="120" y="404" text-anchor="middle" class="sub">main branch</text>
+  </g>
+
+  <g>
+    <rect x="262" y="362" width="196" height="56" rx="10" fill="#11161d" stroke="#7c86ff" stroke-width="1.5" />
+    <text x="360" y="386" text-anchor="middle" class="title">GitHub</text>
+    <text x="360" y="404" text-anchor="middle" class="sub">VigilCortex repo</text>
+  </g>
+
+  <g>
+    <rect x="502" y="362" width="196" height="56" rx="10" fill="#11161d" stroke="#2dd4bf" stroke-width="1.5" />
+    <text x="600" y="386" text-anchor="middle" class="title">Render</text>
+    <text x="600" y="404" text-anchor="middle" class="sub">auto-deploy · web service</text>
+  </g>
+
+  <g>
+    <rect x="742" y="362" width="196" height="56" rx="10" fill="#11161d" stroke="#3fb950" stroke-width="1.5" />
+    <text x="840" y="386" text-anchor="middle" class="title">Live App</text>
+    <text x="840" y="404" text-anchor="middle" class="sub">HTTPS · FastAPI + SSE</text>
+  </g>
+</svg>
