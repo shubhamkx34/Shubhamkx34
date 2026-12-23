@@ -322,7 +322,7 @@
       <th align="right" width="28%">
         <a href="https://github.com/shubhamkx34/VigilCortex-Drone_Security_Agentic_System"><img src="https://img.shields.io/badge/GitHub-Repo-2563EB?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=0B0F17" alt="Repo" /></a>
         <!-- FILL: paste your live link -->
-        <a href="YOUR_RENDER_URL"><img src="https://img.shields.io/badge/Live-Demo-DC2626?style=for-the-badge&logo=googlechrome&logoColor=F8FAFC&labelColor=0B0F17" alt="Live demo" /></a>
+        <a href="https://vigilcortex-drone-security-agentic-system-6x3i.onrender.com/"><img src="https://img.shields.io/badge/Live-Demo-DC2626?style=for-the-badge&logo=googlechrome&logoColor=F8FAFC&labelColor=0B0F17" alt="Live demo" /></a>
       </th>
     </tr>
   </thead>
