@@ -331,7 +331,7 @@
       <td colspan="2" align="center">
         <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0F17,30:2563EB,50:F8FAFC,70:DC2626,100:0B0F17&height=2" alt="" />
         <br/><br/>
-        <img src="./assets/vigilcortex.svg" width="900" alt="VigilCortex: scenarios.json dataset and Operator UI to FastAPI, Patrol and LangGraph Agent with Neon PostgreSQL PGVector, Tier-1 Safety Rules, Gemini Vision, Hybrid Retrieval, HITL approvals, and Render auto-deployment" />
+        <img src="assets/Vigilcortex.svg" width="900" alt="VigilCortex: scenarios.json dataset and Operator UI to FastAPI, Patrol and LangGraph Agent with Neon PostgreSQL PGVector, Tier-1 Safety Rules, Gemini Vision, Hybrid Retrieval, HITL approvals, and Render auto-deployment" />
       </td>
     </tr>
     <tr>
