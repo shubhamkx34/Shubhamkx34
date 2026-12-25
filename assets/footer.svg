@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 90" width="960" height="90" role="img" aria-label="Footer">
+  <defs>
+    <pattern id="foot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="#1e293b" opacity="0.7" />
+    </pattern>
+
+    <radialGradient id="fglow-blue" cx="18%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#0b0f17" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="fglow-red" cx="82%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#dc2626" stop-opacity="0.30" />
+      <stop offset="100%" stop-color="#0b0f17" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="fbar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b0f17" stop-opacity="0" />
+      <stop offset="28%" stop-color="#dc2626" />
+      <stop offset="50%" stop-color="#f8fafc" />
+      <stop offset="72%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#0b0f17" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="fglow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="foot-clip">
+      <rect x="2" y="2" width="956" height="86" rx="12" />
+    </clipPath>
+  </defs>
+
+  <rect x="2" y="2" width="956" height="86" rx="12" fill="#0b0f17" stroke="#1e293b" stroke-width="1.5" />
+
+  <g clip-path="url(#foot-clip)">
+    <rect x="2" y="2" width="956" height="86" fill="url(#foot-grid)" />
+    <rect x="2" y="2" width="956" height="86" fill="url(#fglow-blue)" />
+    <rect x="2" y="2" width="956" height="86" fill="url(#fglow-red)" />
+
+    <rect x="60" y="2" width="840" height="2" fill="url(#fbar)" />
+    <rect x="60" y="86" width="840" height="2" fill="url(#fbar)" />
+
+    
+    <path d="M 18,30 L 18,16 L 32,16" fill="none" stroke="#2563eb" stroke-width="1.6" opacity="0.8" />
+    <path d="M 928,16 L 942,16 L 942,30" fill="none" stroke="#dc2626" stroke-width="1.6" opacity="0.8" />
+    <path d="M 18,60 L 18,74 L 32,74" fill="none" stroke="#2563eb" stroke-width="1.6" opacity="0.8" />
+    <path d="M 928,74 L 942,74 L 942,60" fill="none" stroke="#dc2626" stroke-width="1.6" opacity="0.8" />
+
+    
+    <path id="fl" d="M 0,45 L 280,45 L 310,32 L 420,32" fill="none" stroke="#2563eb" stroke-width="1.4" stroke-opacity="0.45" />
+    <path id="fl2" d="M 0,62 L 260,62 L 290,58 L 420,58" fill="none" stroke="#2563eb" stroke-width="1.2" stroke-opacity="0.3" />
+    <path id="fr" d="M 960,45 L 680,45 L 650,32 L 540,32" fill="none" stroke="#dc2626" stroke-width="1.4" stroke-opacity="0.45" />
+    <path id="fr2" d="M 960,62 L 700,62 L 670,58 L 540,58" fill="none" stroke="#dc2626" stroke-width="1.2" stroke-opacity="0.3" />
+
+    <circle cx="420" cy="32" r="3" fill="#2563eb" filter="url(#fglow)" />
+    <circle cx="540" cy="32" r="3" fill="#dc2626" filter="url(#fglow)" />
+    <polygon points="480,35 490,45 480,55 470,45" fill="#0f172a" stroke="url(#fbar)" stroke-width="1.5" />
+    <circle cx="480" cy="45" r="2.8" fill="#f8fafc" filter="url(#fglow)" />
+
+    <circle r="2.8" fill="#60a5fa" filter="url(#fglow)">
+      <animateMotion dur="3.2s" repeatCount="indefinite"><mpath href="#fl" /></animateMotion>
+    </circle>
+    <circle r="2.8" fill="#f87171" filter="url(#fglow)">
+      <animateMotion dur="3.2s" begin="0.5s" repeatCount="indefinite"><mpath href="#fr" /></animateMotion>
+    </circle>
+  </g>
+</svg>
