@@ -91,7 +91,7 @@
   <tr>
     <td align="center"><b>Frontend</b></td>
     <td>
-      <img align="middle" src="https://skillicons.dev/icons?i=react,vite,tailwind&theme=dark" alt="frontend" />
+      <img align="middle" src="https://skillicons.dev/icons?i=react,tailwind&theme=dark" alt="frontend" />
       <img align="middle" src="https://img.shields.io/badge/GSAP-0B0F17?style=for-the-badge&logo=greensock&logoColor=88CE02" alt="GSAP" />
       <img align="middle" src="https://img.shields.io/badge/React%20Router-0B0F17?style=for-the-badge&logo=reactrouter&logoColor=EF4444" alt="React Router" />
       <img align="middle" src="https://img.shields.io/badge/Web%20Speech%20API-0B0F17?style=for-the-badge&logoColor=F8FAFC" alt="Web Speech API" />
@@ -102,7 +102,6 @@
     <td>
       <img align="middle" src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" alt="backend" />
       <img align="middle" src="https://img.shields.io/badge/JWT-0B0F17?style=for-the-badge&logo=jsonwebtokens&logoColor=F8FAFC" alt="JWT" />
-      <img align="middle" src="https://img.shields.io/badge/bcrypt-0B0F17?style=for-the-badge&logoColor=F8FAFC" alt="bcrypt" />
       <img align="middle" src="https://img.shields.io/badge/Cloudinary-0B0F17?style=for-the-badge&logo=cloudinary&logoColor=3B82F6" alt="Cloudinary" />
       <img align="middle" src="https://img.shields.io/badge/SSE-0B0F17?style=for-the-badge&logoColor=F8FAFC" alt="SSE" />
       <img align="middle" src="https://img.shields.io/badge/Zod-0B0F17?style=for-the-badge&logo=zod&logoColor=3B82F6" alt="Zod" />
@@ -142,8 +141,6 @@
     <td align="center"><b>DevOps &amp; Tools</b></td>
     <td>
       <img align="middle" src="https://skillicons.dev/icons?i=docker,aws,githubactions,git,github,postman&theme=dark" alt="devops" />
-      <img align="middle" src="https://img.shields.io/badge/Vercel-0B0F17?style=for-the-badge&logo=vercel&logoColor=F8FAFC" alt="Vercel" />
-      <img align="middle" src="https://img.shields.io/badge/Render-0B0F17?style=for-the-badge&logo=render&logoColor=F8FAFC" alt="Render" />
     </td>
   </tr>
 </table>
