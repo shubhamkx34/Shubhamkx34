@@ -377,6 +377,67 @@
 <br/>
 
 
+<!-- ───────────── 5. F90 MOTION ───────────── -->
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left" width="72%"><code>▸ 05 // F90 Motion | Interactive Web Telemetry Application</code></th>
+      <th align="right" width="28%">
+        <a href="https://github.com/shubhamkx34/F90-Motion"><img src="https://img.shields.io/badge/GitHub-Repo-2563EB?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=0B0F17" alt="Repo" /></a>
+        <!-- FILL: paste your live link -->
+        <a href="https://f90-motion.netlify.app/"><img src="https://img.shields.io/badge/Live-Demo-DC2626?style=for-the-badge&logo=googlechrome&logoColor=F8FAFC&labelColor=0B0F17" alt="Live demo" /></a>
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td colspan="2" align="center">
+        <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0F17,30:2563EB,50:F8FAFC,70:DC2626,100:0B0F17&height=2" alt="" />
+        <br/><br/>
+        <img src="./assets/f90.svg" width="900" alt="F90 Motion: footage compressed with HandBrake, stored in an assets repo, served by jsDelivr CDN into a React and Vite app with GSAP page transitions, ScrollTrigger and scroll-mapped image sequences" />
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2">
+        <p>An interactive BMW M5 CS (F90) automotive showcase and web telemetry application built as a 4-page React (Vite) SPA (Home, Machine, Records, Telemetry) with GSAP <code>scaleY</code> transitions, an interactive M-Drive telemetry dashboard, scroll-scrubbed car frames, and CDN-served video.</p>
+        <p><code>React.js</code> <code>Vite</code> <code>Tailwind CSS</code> <code>GSAP</code> <code>ScrollTrigger</code> <code>React Router DOM</code> <code>jsDelivr CDN</code></p>
+        <details>
+          <summary><b>🛡️ How it is built</b> (click to expand)</summary>
+          <br/>
+          <table width="100%">
+            <thead>
+              <tr>
+                <th align="left" width="24%">Decision</th>
+                <th align="left">What it does</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><b>4-page React SPA</b></td>
+                <td>Built with React (Vite) and React Router DOM across Home, Machine, Records, and Telemetry views with a full-screen video landing, track record displays, and GPU-composited GSAP <code>scaleY</code> page transitions.</td>
+              </tr>
+              <tr>
+                <td><b>M-Drive Telemetry dashboard</b></td>
+                <td>Centralized React state object switches across 3 drive modes (Efficient, Sport, Track), dynamically updating 4 powertrain gauges, a 2D G-force radar, and WebGL background themes.</td>
+              </tr>
+              <tr>
+                <td><b>Scroll-scrubbed frames</b></td>
+                <td>Preloads 9 scroll-scrubbed car frames driven by GSAP ScrollTrigger outside React state to maintain smooth frame rates without extra re-renders.</td>
+              </tr>
+              <tr>
+                <td><b>CDN video &amp; mobile tuning</b></td>
+                <td>Serves compressed video via jsDelivr CDN, downscales WebGL resolution on smaller viewports, and disables custom cursors on touch devices using a custom <code>useMediaQuery</code> hook.</td>
+              </tr>
+            </tbody>
+          </table>
+        </details>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<br/>
+
 <!-- ───────────── 4. MULTI-AGENT RESEARCH ───────────── -->
 <table width="100%">
   <thead>
@@ -438,66 +499,7 @@
 <br/>
 
 
-<!-- ───────────── 5. F90 MOTION ───────────── -->
-<table width="100%">
-  <thead>
-    <tr>
-      <th align="left" width="72%"><code>▸ 05 // F90 Motion | Interactive Web Telemetry Application</code></th>
-      <th align="right" width="28%">
-        <a href="https://github.com/shubhamkx34/F90-Motion"><img src="https://img.shields.io/badge/GitHub-Repo-2563EB?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=0B0F17" alt="Repo" /></a>
-        <!-- FILL: paste your live link -->
-        <a href="https://f90-motion.netlify.app/"><img src="https://img.shields.io/badge/Live-Demo-DC2626?style=for-the-badge&logo=googlechrome&logoColor=F8FAFC&labelColor=0B0F17" alt="Live demo" /></a>
-      </th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td colspan="2" align="center">
-        <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0F17,30:2563EB,50:F8FAFC,70:DC2626,100:0B0F17&height=2" alt="" />
-        <br/><br/>
-        <img src="./assets/f90.svg" width="900" alt="F90 Motion: footage compressed with HandBrake, stored in an assets repo, served by jsDelivr CDN into a React and Vite app with GSAP page transitions, ScrollTrigger and scroll-mapped image sequences" />
-      </td>
-    </tr>
-    <tr>
-      <td colspan="2">
-        <p>An interactive BMW M5 CS (F90) automotive showcase and web telemetry application built as a 4-page React (Vite) SPA (Home, Machine, Records, Telemetry) with GSAP <code>scaleY</code> transitions, an interactive M-Drive telemetry dashboard, scroll-scrubbed car frames, and CDN-served video.</p>
-        <p><code>React.js</code> <code>Vite</code> <code>Tailwind CSS</code> <code>GSAP</code> <code>ScrollTrigger</code> <code>React Router DOM</code> <code>jsDelivr CDN</code></p>
-        <details>
-          <summary><b>🛡️ How it is built</b> (click to expand)</summary>
-          <br/>
-          <table width="100%">
-            <thead>
-              <tr>
-                <th align="left" width="24%">Decision</th>
-                <th align="left">What it does</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><b>4-page React SPA</b></td>
-                <td>Built with React (Vite) and React Router DOM across Home, Machine, Records, and Telemetry views with a full-screen video landing, track record displays, and GPU-composited GSAP <code>scaleY</code> page transitions.</td>
-              </tr>
-              <tr>
-                <td><b>M-Drive Telemetry dashboard</b></td>
-                <td>Centralized React state object switches across 3 drive modes (Efficient, Sport, Track), dynamically updating 4 powertrain gauges, a 2D G-force radar, and WebGL background themes.</td>
-              </tr>
-              <tr>
-                <td><b>Scroll-scrubbed frames</b></td>
-                <td>Preloads 9 scroll-scrubbed car frames driven by GSAP ScrollTrigger outside React state to maintain smooth frame rates without extra re-renders.</td>
-              </tr>
-              <tr>
-                <td><b>CDN video &amp; mobile tuning</b></td>
-                <td>Serves compressed video via jsDelivr CDN, downscales WebGL resolution on smaller viewports, and disables custom cursors on touch devices using a custom <code>useMediaQuery</code> hook.</td>
-              </tr>
-            </tbody>
-          </table>
-        </details>
-      </td>
-    </tr>
-  </tbody>
-</table>
 
-<br/>
 
 <!-- ───────────── 6. VAULTDROP ───────────── -->
 <table width="100%">
